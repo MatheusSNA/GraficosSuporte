@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Tema Escuro</title>
+    <!-- Use o CDN do Tailwind para facilitar a estilização responsiva -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* assets/styles.css - regras de estilo do seu projeto */
+        body {
+            background-color: #1e1e1e;
+            color: #f0f0f0;
+            font-family: 'Inter', sans-serif;
+            padding: 20px;
+        }
+
+        /* Classe para o contêiner do componente */
+        .component-container {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Estilo para o rótulo do seletor */
+        .label-text {
+            color: #f0f0f0; /* Garante que o texto do rótulo seja branco */
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Estilos do Dropdown, adaptados para HTML puro */
+        .select-wrapper {
+            position: relative;
+            background-color: #2c2c2c;
+            border: 1px solid #444;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .select-input {
+            width: 100%;
+            padding: 10px 40px 10px 15px; /* Espaço para o ícone da seta */
+            background-color: transparent;
+            color: #f0f0f0;
+            border: none;
+            outline: none;
+            cursor: pointer;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+        }
+        
+        .select-input::placeholder {
+            color: #ffffff;
+            opacity: 1; /* Garante que o placeholder seja visível */
+        }
+
+        .select-arrow {
+            position: absolute;
+            top: 50%;
+            right: 15px;
+            transform: translateY(-50%);
+            color: #ffffff;
+            pointer-events: none;
+        }
+
+        /* Estilo para a lista de opções (pode ser simulado com um <ul>) */
+        .options-list {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            z-index: 10;
+            background-color: #2c2c2c;
+            border: 1px solid #444;
+            border-top: none;
+            border-radius: 0 0 8px 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .options-list li {
+            padding: 10px 15px;
+            cursor: pointer;
+            color: #ffffff;
+        }
+
+        .options-list li:hover {
+            background-color: #444;
+        }
+    </style>
+</head>
+<body>
+
+<div class="component-container">
+    <!-- Rótulo do seletor -->
+    <label for="filtro-equipe" class="label-text">Filtrar por Equipe (Fila):</label>
+
+    <!-- Contêiner do seletor com estilos aplicados -->
+    <div class="select-wrapper">
+        <!-- Input de texto simulando o placeholder -->
+        <input type="text" id="filtro-equipe" class="select-input" placeholder="Todas as Filas" readonly>
+        
+        <!-- Ícone de seta para o dropdown -->
+        <span class="select-arrow">&#9660;</span>
+        
+        <!-- Simulação da lista de opções (oculta por padrão) -->
+        <!-- Você pode descomentar esta parte para ver como a lista de opções deveria ser -->
+        <!--
+        <ul class="options-list">
+            <li>Todas as Filas</li>
+            <li>Fila Suporte</li>
+            <li>Fila Comercial</li>
+            <li>Fila Financeiro</li>
+        </ul>
+        -->
+    </div>
+</div>
+
+</body>
+</html>
